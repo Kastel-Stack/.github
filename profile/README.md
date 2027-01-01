@@ -24,7 +24,6 @@ These are design and development areas, not a claim that every component has bee
 - [Synergy Work Intelligence](https://swi.kastelfutures.com/) — the organisational application.
 - [Kastel ground truth](https://github.com/Kastel-Stack/kastel-ground-truth) — public design doctrine.
 - [Kastel node template](https://github.com/Kastel-Stack/kastel-node-template) — reusable deployment starting point; review its actual readiness and licences.
-- [Earlier framework description](../archive/profile-before-2027-01-01.md) — retained for historical context, not current deployment authority.
 
 ## Principles
 
